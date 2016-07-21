@@ -1,19 +1,17 @@
-Tmprry's Codebook Pre-listing
+待補演算法
 -------------------------
 
 # First
-* default code
+* default code 
 * vim configuration 
 
 
 # Mathematics
 * Prime
-* Two-Set
 
 
 # Data Structure
 * Treap
-*
 
 # Geometry 
 
